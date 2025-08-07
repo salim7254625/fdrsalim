@@ -1,0 +1,15 @@
+@import "tailwindcss";
+.slick-dots{
+    visibility: hidden;
+    display: flex;
+    background-color: blanchedalmond;
+    position: relative;
+
+}.slick-dots li{
+    display: flex;
+    color: blue;position: absolute;
+}.hob:hover .abb{
+background-color: blueviolet;
+cursor: pointer;
+border-radius: 10px;
+}
