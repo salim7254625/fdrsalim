@@ -20,7 +20,7 @@ const Home = () => {
       <Product />
       <Productt />
       <Apidata2 />
-      <AddSection />
+      {/* <AddSection /> */}
       <SpecialOffers />
      <Footer/>
     </>
